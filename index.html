@@ -331,7 +331,7 @@ header{border-bottom-width:2px}
 .branch .bp::before{content:"📞 "}
 @media(max-width:900px){.bgrid{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.bgrid{grid-template-columns:1fr}}
-/* owner 2026-12-24 19:50: Bangla conjunct fix + plane animation + branch numbers */
+/* owner 2026-12-24 19:50: Bangla conjunct fix + static plane + branch numbers */
 html[lang="bn"] body,html[lang="bn"] h1,html[lang="bn"] h2,html[lang="bn"] h3,html[lang="bn"] h4,html[lang="bn"] p,html[lang="bn"] a,html[lang="bn"] button,html[lang="bn"] input,html[lang="bn"] select,html[lang="bn"] textarea,html[lang="bn"] label{font-family:'Hind Siliguri','Noto Sans Bengali','Segoe UI',sans-serif}
 html[lang="bn"] *{letter-spacing:0!important}
 html[lang="bn"] .hero h1{line-height:1.42;font-weight:700;padding:.08em 0 .04em}
@@ -339,10 +339,8 @@ html[lang="bn"] .dhero h1{line-height:1.42;font-weight:700;padding:.08em 0 .04em
 html[lang="bn"] h2,html[lang="bn"] h3,html[lang="bn"] h4{line-height:1.45;font-weight:700}
 html[lang="bn"] .hero p,html[lang="bn"] .branch p{line-height:1.75}
 html[lang="bn"] .kicker,html[lang="bn"] .branch .bt{font-weight:600}
-.hero-plane{-webkit-mask-image:radial-gradient(ellipse 74% 76% at 50% 50%,#000 52%,transparent 80%);mask-image:radial-gradient(ellipse 74% 76% at 50% 50%,#000 52%,transparent 80%);position:absolute;right:5.5%;top:15%;width:clamp(125px,16vw,215px);z-index:1;pointer-events:none;animation:planeFloat 5.5s ease-in-out infinite alternate;will-change:transform}
-@keyframes planeFloat{from{transform:translate(0,13px)}to{transform:translate(10px,-17px)}}
+.hero-plane{-webkit-mask-image:radial-gradient(ellipse 74% 76% at 50% 50%,#000 52%,transparent 80%);mask-image:radial-gradient(ellipse 74% 76% at 50% 50%,#000 52%,transparent 80%);position:absolute;right:5.5%;top:15%;width:clamp(125px,16vw,215px);z-index:1;pointer-events:none;}
 @media(max-width:640px){.hero-plane{right:3%;top:9%;width:112px;opacity:.96}}
-@media(prefers-reduced-motion:reduce){.hero-plane{animation:none}}
 .branch .bp{display:inline-flex;align-items:center;gap:10px;font-size:20px;font-weight:800;color:var(--navy);line-height:1.2}
 .branch .bp::before{content:none}
 .branch .bp svg{width:27px;height:27px;flex:0 0 27px}
